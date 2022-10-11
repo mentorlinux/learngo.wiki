@@ -26,9 +26,9 @@ As you can see other places where dont put any value is replaced by 0. this is c
 # Array comparison 
 One can compare arrays using == or !=
 
-`var a = [3]int{10, 20, 30}`
-`var b = [3]int{10, 20, 30}`
-`fmt.Println(a == b) // prints true` 
+`var a = [3]int{10, 20, 30}                                                                                                                            
+ var b = [3]int{10, 20, 30}                                                                                                                  
+ fmt.Println(a == b) // prints true` 
 
 
 ***
